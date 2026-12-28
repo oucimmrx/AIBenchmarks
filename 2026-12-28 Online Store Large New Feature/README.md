@@ -73,3 +73,14 @@ All five are complete, working implementations with the same architecture and eq
 | **Overall** | **2nd (83)** | **5th (75)** | **4th (79)** | **3rd (80)** | **1st (86)** |
 
 Each cell shows the place, then a score from 1 to 100. Higher is always better, so a high bug score means fewer and milder bugs.
+
+# Engine Stats
+
+## Qwen3.8-FN-NVFP4-DQ8
+![Stats](Qwen3.8.png)
+
+## Qwen4-35B-A3B-MXFP8
+![Stats](Qwen4.png)
+
+## Muse-Glimmer-1.5-30B-NVFP4
+![Stats](Glimmer.png)
