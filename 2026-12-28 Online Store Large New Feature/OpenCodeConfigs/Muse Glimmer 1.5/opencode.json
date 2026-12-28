@@ -1,0 +1,63 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "basalt/glimmer-1.5",
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 32768
+    }
+  },
+  "provider": {
+    "basalt": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local Basalt",
+      "compatibility": {
+        "reasoningField": "reasoning_content",
+        "supportsPromptCacheKey": true
+      },
+      "options": {
+        "baseURL": "http://xxxxxxxxxxxxxxxx/v1",
+        "apiKey": "xxxxxxxxxxxxxxxx",
+        "timeout": false,
+        "headerTimeout": false,
+        "chunkTimeout": false
+      },
+      "models": {
+        "glimmer-1.5": {
+          "name": "Muse Glimmer 1.5 30B",
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          },
+          "options": {
+            "reasoningEffort": "xhigh"
+          },
+          "variants": {
+            "high": {
+              "reasoningEffort": "high"
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            }
+          }
+        }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/home/oucai/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/home/oucai",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
+}

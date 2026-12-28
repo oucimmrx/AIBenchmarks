@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "models/Muse-Glimmer-1.5-30B-NVFP4.basalt",
+      "alias": "glimmer-1.5",
+      "gpu": "0,1",
+      "gpu-mode": "split",
+      "kv": "fp8",
+      "max-context": 262144,
+      "max-running": 2,
+      "vision": "dynamic",
+      "temperature": 1.0,
+      "top-p": 0.95,
+      "top-k": 64
+    }
+  ],
+  "engine": {
+    "conversation-cache-mib": 16384,
+    "conversation-cache-disk-mib": 32768,
+    "vram-reserve-mib": 128
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080
+  }
+}
+

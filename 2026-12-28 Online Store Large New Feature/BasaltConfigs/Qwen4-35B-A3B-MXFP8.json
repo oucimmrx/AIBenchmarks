@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "models/Qwen4-35B-A3B-MXFP8.basalt",
+      "gpu": "0",
+      "kv": "fp16",
+      "max-context": 262144,
+      "max-running": 2,
+      "vision": "dynamic"
+    }
+  ],
+  "engine": {
+    "resident-experts": true,
+    "ple-io": "ram",
+    "conversation-cache-mib": 16384,
+    "conversation-cache-disk-mib": 32768,
+    "kv-resident": 1,
+    "vram-reserve-mib": 128
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080
+  }
+}
+

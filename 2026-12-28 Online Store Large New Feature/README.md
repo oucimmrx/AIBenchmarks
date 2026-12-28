@@ -6,8 +6,12 @@ Ubuntu 26.04 boot to terminal only
 ## Harness
 OpenCode Version 2.6.7
 
+[Config Files](./OpenCodeConfigs)
+
 ## Engine
 Basalt 0.10.0
+
+[Config Files](./BasaltConfigs)
 
 # Hardware
 | Category | Name | Model Number | Info |
